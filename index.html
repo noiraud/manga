@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026年 ミッドタウン日比谷クリスマスコンサート</title>
+  <title>ジャンプルーキーで公開中</title>
   <style>
     * {
       box-sizing: border-box;
@@ -96,71 +96,9 @@
 </head>
 <body>
   <main>
-    <!-- 1：タイトル -->
-    <h1>2026年 ミッドタウン日比谷クリスマスコンサート</h1>
+ 
+    <h1>ジャンプルーキーで公開中</h1>
+    <h1><a href="https://rookie.shonenjump.com/series/TWpXKpZjNrQ">ロケ地スケッチ　ローマの休日</a></h1>
 
-    <!-- 2：小見出し -->
-    <section>
-      <h2>ピッコロ児童合唱団</h2>
-      <!-- 3：5つのスロット -->
-      <ul id="piccolo-list" class="video-list"></ul>
-    </section>
-
-    <!-- 4：小見出し -->
-    <section>
-      <h2>オペラの先生たち</h2>
-      <!-- 5：4つのスロット -->
-      <ul id="opera-list" class="video-list"></ul>
-    </section>
-  </main>
-
-  <script>
-    // 3：ピッコロ児童合唱団（5スロット）
-    const piccoloVideos = [
-      { id: "HiIeut9qhnw", title: "赤鼻のトナカイ（園ソロ）" },
-      { id: "ebufK2qZ5cQ", title: "もろびとこぞりて" },
-      { id: "vgZ9Mavv6W0", title: "サンタが町にやってくる" },
-      { id: "_YnLKREw_lo", title: "ジングルベル" },
-      { id: "WLNTntP75qg", title: "きよしこの夜" }
-    ];
-
-    // 5：オペラの先生たち（4スロット）
-    const operaVideos = [
-      { id: "rREst7juGWQ", title: "ラ・トラヴィアータ（椿姫）" },
-      { id: "g7k8eC5PjEY", title: "神の御子は今宵しも 1" },
-      { id: "ZzJUntYz-EQ", title: "神の御子は今宵しも 2" },
-      { id: "9AVOZ_1hlhY", title: "ハレルヤ" }
-    ];
-
-    function renderVideoList(containerId, videos) {
-      const container = document.getElementById(containerId);
-      videos.forEach(({ id, title }) => {
-        const li = document.createElement("li");
-        li.className = "video-item";
-
-        const link = document.createElement("a");
-        link.href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-
-        const img = document.createElement("img");
-        img.className = "thumb";
-        img.src = `https://img.youtube.com/vi/${encodeURIComponent(id)}/hqdefault.jpg`;
-        img.alt = title;
-        img.loading = "lazy";
-
-        const span = document.createElement("span");
-        span.className = "video-title";
-        span.textContent = title;
-
-        link.append(img, span);
-        li.appendChild(link);
-        container.appendChild(li);
-      });
-    }
-
-    renderVideoList("piccolo-list", piccoloVideos);
-    renderVideoList("opera-list", operaVideos);
-  </script>
 </body>
 </html>
